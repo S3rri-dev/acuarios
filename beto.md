@@ -4,7 +4,7 @@
 
 Un tronco con Bucephalandra y una hilera de rocas enmarcan la zona plantada a la derecha. A la izquierda, la arena blanca queda abierta para las Corydoras.
 
-![Vista frontal del BLAU de 38 L, con arena blanca a la izquierda y el tronco plantado y Betto a la derecha.](fotos/beto/2026-12-18-vista-general.webp)
+![Vista frontal del BLAU de 38 L con Betto sobre la arena blanca a la izquierda y el tronco plantado a la derecha.](fotos/beto/2026-12-18-vista-general.webp)
 
 *Vista frontal de la urna derecha · 18 de diciembre de 2026*
 

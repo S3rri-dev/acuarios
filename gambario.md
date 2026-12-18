@@ -4,9 +4,9 @@
 
 Un plantado de estilo holandés con Monte Carlo al frente y macizos de tallos verdes y cobrizos al fondo. La franja abierta en la parte superior deja sitio a las rasboras, mientras las Bloody Mary pastan entre el tapizado y los tallos.
 
-![Vista frontal del gambario BLAU de 28 L, con Monte Carlo al frente, Rotalas al fondo y las pipas NeoFLOW a la izquierda.](fotos/gambario.webp)
+![Vista frontal del gambario BLAU de 28 L, con Monte Carlo al frente, Rotalas al fondo y las pipas NeoFLOW a la izquierda.](fotos/gambario/2026-12-18-vista-general.webp)
 
-*Vista frontal de la urna izquierda · 17 de diciembre de 2026*
+*Vista frontal de la urna izquierda · 18 de diciembre de 2026*
 
 ## Montaje
 
@@ -69,9 +69,9 @@ Referencias de los alimentos. [Ocean Nutrition](https://oceannutrition.com/produ
 | ![Rotalas cobrizas y gambas Bloody Mary entre las hojas de Staurogyne.](fotos/gambario/2026-12-18-plantas.webp) | ![Detalle de la pipa transparente y el NeoReliever junto a la superficie.](fotos/gambario/2026-12-18-salida.webp) | ![Drop checker de CO₂ montado en el cristal derecho del gambario.](fotos/gambario/2026-12-18-drop-checker.webp) |
 
 <details>
-<summary>Vista frontal del 18 de diciembre de 2026</summary>
+<summary>Vista frontal del 17 de diciembre de 2026</summary>
 
-![Vista frontal del gambario del 18 de diciembre, con el tapizado iluminado y las pipas visibles.](fotos/gambario/2026-12-18-vista-general.webp)
+![Vista frontal del gambario después del cambio de pipas.](fotos/gambario.webp)
 
 </details>
 
