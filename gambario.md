@@ -8,6 +8,10 @@ Un plantado de estilo holandés con Monte Carlo al frente y macizos de tallos ve
 
 *Urna izquierda · Foto del 17 de diciembre de 2026 · Ficha actualizada el 18 de diciembre de 2026*
 
+![Gambas Bloody Mary y rasboras merah sobre el tapizado de Monte Carlo.](fotos/gambario-detalle-2026-12-18.jpg)
+
+*Detalle del tapizado y la fauna.*
+
 ## Montaje
 
 | Elemento | Configuración |
