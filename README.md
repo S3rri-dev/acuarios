@@ -2,6 +2,8 @@
 
 Dos acuarios plantados, dos formas de montarlos. Esta bitácora recoge el equipo, las rutinas y las lecturas de cada urna. Ambos montajes servirán de base para un sistema de medición con una sola placa **LPC1768**.
 
+![Ilustración de portada de Acuarios, con un betta rojo entre plantas y madera.](assets/portada-acuarios.webp)
+
 ## Los acuarios
 
 <table>
