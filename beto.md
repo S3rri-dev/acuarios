@@ -49,7 +49,7 @@ Las cantidades de Viformo y espirulina corresponden a las primeras pruebas. La a
 
 ## CO₂ compartido
 
-La botella tiene dos salidas con regulación independiente. El [gambario](gambario.md#luz-y-co₂) recibe CO₂ de 13:30 a 21:30. En el BLAU están instalados el difusor y el indicador, y falta el cuentaburbujas de su salida. El horario quedará definido cuando se compruebe cómo corta la electroválvula.
+La botella tiene dos salidas con regulación independiente. El [gambario](gambario.md#luz-y-co) recibe CO₂ de 13:30 a 21:30. En el BLAU están instalados el difusor y el indicador, y falta el cuentaburbujas de su salida. El horario quedará definido cuando se compruebe cómo corta la electroválvula.
 
 La identificación provisional del conjunto es una botella JBL con regulador modular WYIN Aqua de doble manómetro y electroválvula de 12 V CC. Quedan por confirmar las referencias y qué incluye la pieza pendiente.
 

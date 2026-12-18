@@ -46,7 +46,7 @@ El NeoReliever se conservó por la corriente del montaje. Se valoró un Neo Outl
 
 El CO₂ entra por un AquaRIO Neo Mixer. La electroválvula va controlada por un enchufe inteligente. El *drop checker*, situado en el lateral derecho y registrado como Chihiros Tiny, usa reactivo Seachem. Su color de referencia es verde lima antes de encender la pantalla y durante el fotoperiodo, con un ligero viraje a azul de noche. Está previsto usar reactivo Blau en el próximo recambio. [Ficha del reactivo Blau](https://pezverde.es/accesorios-co2/1586-liquido-indicador-de-co2-blau-8436036497330.html)
 
-La botella es compartida con el [BLAU de 38 L](beto.md#co₂-compartido). Cada urna dispone de su propia salida con aguja y cuentaburbujas para regular el caudal por separado.
+La botella es compartida con el [BLAU de 38 L](beto.md#co-compartido). Cada urna dispone de su propia salida con aguja y cuentaburbujas para regular el caudal por separado.
 
 ### Alimentación
 
