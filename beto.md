@@ -1,12 +1,12 @@
 # Beto · BLAU de 38 L
 
-[Portada](README.md) · [Gambario de 28 L](gambario.md)
+[Portada](README.md) · [Galería](#galería) · [Gambario de 28 L](gambario.md)
 
-Un tronco plantado define el lado derecho de la urna. A la izquierda, la arena blanca queda abierta para las Corydoras. En la vista frontal, Betto nada por encima del tronco.
+Un tronco con Bucephalandra y una hilera de rocas enmarcan la zona plantada a la derecha. A la izquierda, la arena blanca queda abierta para las Corydoras.
 
-![Betto nada sobre el tronco plantado con Bucephalandra. Las Corydoras recorren la arena blanca y la base de las rocas.](fotos/beto.webp)
+![Vista frontal del BLAU de 38 L, con arena blanca a la izquierda y el tronco plantado y Betto a la derecha.](fotos/beto/2026-12-18-vista-general.webp)
 
-*Urna derecha · Ficha actualizada el 18 de diciembre de 2026*
+*Vista frontal de la urna derecha · 18 de diciembre de 2026*
 
 ## Montaje
 
@@ -53,6 +53,12 @@ La botella tiene dos salidas con regulación independiente. El [gambario](gambar
 
 La identificación provisional del conjunto es una botella JBL con regulador modular WYIN Aqua de doble manómetro y electroválvula de 12 V CC. Quedan por confirmar las referencias y qué incluye la pieza pendiente.
 
+## Galería
+
+| Betto | Corydoras y Otocinclus |
+| :---: | :---: |
+| ![Betto de perfil, con las aletas rojas y violetas desplegadas.](fotos/beto/2026-12-18-retrato.webp) | ![Una Corydoras albina en la arena blanca y un Otocinclus sobre una de las rocas.](fotos/beto/2026-12-18-fauna-de-fondo.webp) |
+
 ## Historial
 
 | Fecha | Registro |
@@ -61,6 +67,7 @@ La identificación provisional del conjunto es una botella JBL con regulador mod
 | Diciembre de 2026 | Instalación del difusor y del indicador de CO₂. Incorporación de dos Otocinclus. Uno llegó con el abdomen abultado y se movía con normalidad en la última observación registrada. |
 | 18 dic 2026 | Se documentaron las medidas de la urna, la iluminación, la filtración, el calentador y la rutina de cambios de agua. |
 | 18 dic 2026 | Primeras pruebas de Viformo y espirulina. El Otocinclus de abdomen abultado comió espirulina. Su evolución se sigue mediante observaciones de apetito, respiración y volumen abdominal. |
+| 18 dic 2026 | Nueva sesión de fotos. Se documentó la vista frontal de la urna, un retrato de Betto y la transición entre arena y roca con una Corydoras y un Otocinclus. [Vista frontal anterior](fotos/beto.webp) |
 
 ## Próximos registros
 

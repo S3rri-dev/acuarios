@@ -9,12 +9,12 @@ Dos acuarios plantados, dos formas de montarlos. Esta bitácora recoge el equipo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="gambario.md"><img src="fotos/gambario.webp" alt="Gambario con tapizado verde y macizos de plantas de tallo"></a>
+      <a href="gambario.md"><img src="fotos/gambario/2026-12-18-vista-general.webp" alt="Vista frontal del gambario con un tapizado verde y macizos de plantas de tallo"></a>
       <h3><a href="gambario.md">Gambario · 28 L</a></h3>
       <p>Plantado de estilo holandés con un tapizado de Monte Carlo, rasboras y gambas Bloody Mary.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="beto.md"><img src="fotos/beto.webp" alt="Betto sobre un tronco con Bucephalandra junto a un claro de arena blanca"></a>
+      <a href="beto.md"><img src="fotos/beto/2026-12-18-vista-general.webp" alt="Vista frontal del BLAU, con Betto junto al tronco plantado y un claro de arena blanca"></a>
       <h3><a href="beto.md">Beto · BLAU de 38 L</a></h3>
       <p>Composición triangular con un tronco plantado, una zona de arena para las Corydoras y Betto patrullando arriba.</p>
     </td>

@@ -1,16 +1,12 @@
 # Gambario · BLAU de 28 L
 
-[Portada](README.md) · [Beto · BLAU de 38 L](beto.md)
+[Portada](README.md) · [Galería](#galería) · [Beto · BLAU de 38 L](beto.md)
 
 Un plantado de estilo holandés con Monte Carlo al frente y macizos de tallos verdes y cobrizos al fondo. La franja abierta en la parte superior deja sitio a las rasboras, mientras las Bloody Mary pastan entre el tapizado y los tallos.
 
-![Vista frontal del gambario tras instalar las pipas NeoFLOW, con Monte Carlo al frente y Rotalas al fondo.](fotos/gambario.webp)
+![Vista frontal del gambario BLAU de 28 L, con Monte Carlo al frente, Rotalas al fondo y las pipas NeoFLOW a la izquierda.](fotos/gambario/2026-12-18-vista-general.webp)
 
-*Urna izquierda · Foto del 17 de diciembre de 2026 · Ficha actualizada el 18 de diciembre de 2026*
-
-![Gambas Bloody Mary y rasboras merah sobre el tapizado de Monte Carlo.](fotos/gambario-detalle-2026-12-18.jpg)
-
-*Detalle del tapizado y la fauna.*
+*Vista frontal de la urna izquierda · 18 de diciembre de 2026*
 
 ## Montaje
 
@@ -62,14 +58,25 @@ La botella es compartida con el [BLAU de 38 L](beto.md#co-compartido). Cada urna
 
 Referencias de los alimentos. [Ocean Nutrition](https://oceannutrition.com/product/instant-baby-brine-shrimp/) · [Sera](https://www.sera.de/en/product/freshwater-aquarium/sera-shrimp-granules/) · [Shrimp Dinner](https://www.glasgarten-aquarium.de/en/products/shrimp-dinner-2/) · [Bacter AE](https://www.glasgarten-aquarium.de/en/products/bacter-ae/)
 
+## Galería
+
+![Gambas Bloody Mary pastando en la Monte Carlo con rasboras merah nadando por encima.](fotos/gambario/2026-12-18-fauna.webp)
+
+*Bloody Mary y rasboras merah en el tapizado de Monte Carlo.*
+
+| Macizos de tallos | Salida del filtro | Indicador de CO₂ |
+| :---: | :---: | :---: |
+| ![Rotalas cobrizas y gambas Bloody Mary entre las hojas de Staurogyne.](fotos/gambario/2026-12-18-plantas.webp) | ![Detalle de la pipa transparente y el NeoReliever junto a la superficie.](fotos/gambario/2026-12-18-salida.webp) | ![Drop checker de CO₂ montado en el cristal derecho del gambario.](fotos/gambario/2026-12-18-drop-checker.webp) |
+
 ## Evolución
 
 | Fecha | Registro |
 | --- | --- |
 | Jul 2026 | Montaje inicial de la urna. |
 | 12 dic 2026 | Instalación de las pipas NeoFLOW M y del Neo Mixer. El Neo Inlet L recibido por error se cambió por el M. |
-| 17 dic 2026 | Foto de referencia tras el cambio. Bajó el alga asta de ciervo y aparece menos alga pincel. Las rasboras y las gambas mantienen su actividad habitual. |
-| 18 dic 2026 | Se documentaron los TDS habituales, el uso de sales GH/KH+, la pauta de alimentación en prueba y la lectura de 25 °C. El Neo Mixer se mantiene como difusor. |
+| 17 dic 2026 | Bajó el alga asta de ciervo y aparece menos alga pincel. Las rasboras y las gambas mantienen su actividad habitual. [Vista de referencia tras el cambio de pipas](fotos/gambario.webp) |
+| 18 dic 2026 | Se documentaron los TDS habituales, el uso de sales GH/KH+, la pauta de alimentación en prueba y la lectura de 25 °C. El Neo Mixer se mantiene como difusor. [Primer detalle del tapizado y la fauna](fotos/gambario-detalle-2026-12-18.jpg) |
+| 18 dic 2026 | Nueva sesión de fotos con una vista frontal y detalles de la fauna, las plantas, la salida del filtro y el indicador de CO₂. |
 
 Para seguir el alga pincel, la siguiente comparación quedará mejor documentada con fotos de cerca de las hojas afectadas. El cambio a un FiltoSmart 100 quedó como plan. [Oase FiltoSmart 100](https://www.oase.com/es-ES/acuarios/filtosmart-100)
 
