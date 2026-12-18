@@ -9,7 +9,7 @@ Dos acuarios plantados, dos formas de montarlos. Esta bitácora recoge el equipo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="gambario.md"><img src="fotos/gambario/2026-12-18-vista-general.webp" alt="Vista frontal del gambario con un tapizado verde y macizos de plantas de tallo"></a>
+      <a href="gambario.md"><img src="fotos/gambario.webp" alt="Vista frontal del gambario con un tapizado verde y macizos de plantas de tallo"></a>
       <h3><a href="gambario.md">Gambario · 28 L</a></h3>
       <p>Plantado de estilo holandés con un tapizado de Monte Carlo, rasboras y gambas Bloody Mary.</p>
     </td>
